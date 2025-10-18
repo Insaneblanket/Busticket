@@ -1,0 +1,307 @@
+
+.nav-div{
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1200px;
+    margin-right: 200px;
+    margin-left: 150px;
+
+}
+.nav-links a{
+    text-decoration: none;padding: 15px;
+    color: black;
+
+}
+.navbar button{
+    width: 130px;
+    height: 60px;
+    color: rgba(29, 209, 0, 1);
+    background-color: rgba(29, 209, 0, 0.1);
+    font-size: 20px;
+    border: 1px solid rgba(29, 209, 0, 1);
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    gap: 10px;
+}
+.navbar h1{
+    font-size: 30px;
+}
+.nav-links a:hover{
+    background-color: rgba(150, 150, 150, 0.438);
+    border-radius: 10px;
+}
+
+/*------------------------------------------------navbar----------------------------------------------------*/
+
+/*----------------------------------------------banner-------------------------------------------*/
+
+.banner-img{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    align-items: center;
+    margin-top: 50px;
+
+    
+}
+
+.color-div{
+    position: absolute;
+    width: 1200px;
+    height: 563px;
+    border-radius: 30px;
+    background-color: rgba(51, 50, 50, 0.534);
+}
+.banner-text{
+    position: absolute;
+    text-align: center;
+}
+.banner-text p{
+    font-size: 20px;
+        font-weight: bold;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: white;
+}
+.banner-text h1{
+    font-size: 50px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: -10px;
+    color:white;
+}
+.banner-text span{
+    color: rgba(44, 236, 44, 0.767);
+}
+.banner-button{
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: rgb(18, 212, 18);
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    border: 1px solid transparent;
+}
+.banner-button:hover{
+    background-color: transparent;
+    border: 1px solid white;
+}
+.banner-button:active{
+    background-color: rgba(0, 0, 0, 0.336);
+}
+.oft-btn{
+    transition: .15s;
+    margin-bottom: 100px;
+}
+.oft-btn :hover{
+    transform: translateY(-20px);
+}
+
+.banner-bottom{
+    width: 280px;
+    border: none;
+    display: flex;
+    margin-left: 20px;
+    border-radius: 10px;
+    border-bottom: 4px solid rgb(13, 194, 13);
+    background-color: white;
+    transition: .15s;
+}
+.banner-bottom:hover{
+    transform: translateY(-20px);
+}
+
+/*-----------------------------------------------Banner-------------------------------------------------*/
+
+/*---------------------------------------------Offer page------------------------------------------------*/
+.offer-starting{
+    text-align: center;
+    margin-top: 100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.coupon-div-main{
+    display: flex;
+    justify-content: center;
+
+}
+.coupon-main{
+    display: flex;
+    justify-content: center;
+    width: 583px;
+    height: 250px;
+    background-color: rgba(255, 191, 15, 1);
+    margin: 20px;
+    border-radius: 20px;
+    transition: transform .15s;
+}
+.coupon-main:hover{
+    transform: scale(1.1);
+    transform: translateY(-20);
+}   
+.offer-btn button{
+    cursor: pointer;
+}
+.oft-btn{
+    padding: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+        color: rgb(18, 221, 18);
+        font-size: 20px;
+        border-radius: 10px;
+        border: 1px solid green;
+        margin-top: 30px;
+}
+.oft-btn:hover{
+    cursor: pointer;
+    background-color: rgb(39, 214, 39);
+    color: white;
+    border:1px solid transparent;
+}
+.oft-btn:active{
+    background-color: rgb(91, 238, 32);
+}
+/*----------------------------------------------main---------------------------------------------------*/
+.border-div{
+    border-top-left-radius: 70px;
+    border-top-right-radius: 70px;
+    border-top: 2px solid rgb(25, 221, 25);
+    width: 1700px;
+    height: 2100px;
+    background-color: rgba(247, 248, 248, 1);
+    margin: 0%;
+}
+.main-div-main{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.nthchild{
+    margin-top: 130px;
+    text-align: center;
+    font-size: 50px;
+    
+
+}
+.schild{
+    text-align: center;
+    font-size: 20px;
+    margin-top: -20px;
+}
+.info-div{
+    width: 1200px;
+    height: 450px;
+    background-color: white;
+    box-shadow: 3px 3px 25px 13px rgba(184, 185, 184, 0.397);
+    border-radius: 15px;
+    display: flex;
+    
+}
+.info{
+    width: 700px;
+    height: 80px;
+    background-color: rgba(247, 248, 248, 1);
+    
+}
+.info-btn{
+    font-size: 16.5px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    margin: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    opacity: 0.9;
+}
+.info-btn:hover{
+    border-radius: 10px;
+    background-color: rgb(218, 218, 218);
+}
+
+/*------------------------------------------------seat---------------------------------------------------------*/
+.seat-div{
+    width: 1200px;
+    height: 1000px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 3px 3px 20px 15px rgba(184, 185, 184, 0.397);
+}
+.button button{
+    font-size: 16px;
+    width: 110px;
+    height: 40px;
+    margin: 5px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+}
+.button div p{
+    font-size: 20px;
+}
+.button button:hover{
+    background-color: rgb(204, 204, 204);
+}
+.button button:focus{
+    background-color: rgb(70, 202, 99);
+}
+
+
+.idk:hover{
+    background-color: rgb(4, 156, 4);
+}
+.idk{
+    background-color: rgb(32, 231, 32);
+        border: none;
+        cursor: pointer;
+        color: white;
+}
+#nig{
+    width: 300px;
+        margin-left: 40px;
+        height: 50px;
+        font-size: 18px;
+        background-color: rgb(26, 224, 26);
+        border: 1px solid transparent;
+        border-radius: 10px;
+        color: white;
+}
+#nig:hover{
+    background-color: rgb(6, 151, 6);
+    cursor: pointer;
+}
+
+/*---------------------------------footer---------------------------------------------*/
+footer{
+    
+    width: 1200px;
+    margin: 0%;
+    
+    padding-top: 70px;
+    padding-bottom: 120px;
+}
+.footer-links a{
+    text-decoration: none;
+    color: white;
+    justify-content: center;
+    padding: 20px;
+    
+}
+.footer-links{
+    margin-top: 50px;
+}
+.footer-main{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
